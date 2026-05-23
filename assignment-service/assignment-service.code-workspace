@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../employee-service"
+		},
+		{
+			"path": "../task-service"
+		},
+		{
+			"path": "../../pwc/data-processor-api"
+		}
+	],
+	"settings": {}
+}
